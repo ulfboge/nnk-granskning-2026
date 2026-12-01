@@ -2,7 +2,7 @@
 
 *Metodik för att fånga in och registrera Naturvårdsenhetens kunskap om livsmiljötyper*
 
-**Version 2.32 · 2026-11-27** · Gäller Natura 2000-områden och statliga naturreservat i Södermanlands län  
+**Version 2.33 · 2026-12-01** · Gäller Natura 2000-områden och statliga naturreservat i Södermanlands län  
 *Senaste ändring:* *Typ ej styrkt* behåller typen enligt FAQ 22 (klassning 1, justering 1, tillstånd okänt) i stället för Osäker (avsnitt 5). [Versionshistorik och källor](#om-dokumentet) längst ned.
 
 ---
@@ -140,6 +140,8 @@ Kolumnnamnen i blanketten (`blankett_forvaltarkunskap_nnk.xlsx`) är valda så a
 Blankettens kolumn J *Bevarandestatus* (bevarandetillståndet enligt bevarandeplanen) har ingen egen motsvarighet i lagret. Den är ett skrivbordsunderlag inför bedömningen av `tillstand` och är inget facit. Sedan blankettversion 1.9 finns alla 197 Natura 2000-objekt med, även de som saknar terrester livsmiljötyp (P4 m.fl.).
 
 **Kodvärden för `Vad ska kontrolleras`** (från lathunden, tre likadana rullistor så flera val går att göra): Typiska och karakteristiska arter · Strukturer · Hävd · Funktioner (hydrologi, störningar) · Morfologi (jordart, formationer) · Annan negativ påverkan
+
+**Annan negativ påverkan** (länets avgränsning 2026-12-01, NV har ingen definition): påverkan från ingrepp eller tillförsel som inte är brist på hävd (3) eller ändrad hydrologi (4). Till exempel exploatering, bebyggelse, täkt, slitage och tramp, gödsling eller kvävenedfall, nedskräpning och främmande arter. Skriv i *Kommentar - kontrollbehov* vilken påverkan det gäller. Avgränsningen ändras om NV ger besked.
 
 *Se [Typiska och karakteristiska arter](typiska-arter.html) för artlistor per naturtyp, som stöd när detta väljs.*
 
@@ -397,6 +399,8 @@ Som kontroll av att sumpskogstyperna (9006, 9080, 9740, 9750) och myrarna ligger
 
 **Hällmarkstorräng och basiska berghällar** (beslut 2026-09-29, efter NV:s vägledningar): 6110 är enligt vägledningen "i de flesta fall beroende av ett extensivt bete" och bedöms enligt R7A, liksom den hävdade undertypen 8231. 8232 (*Ej hävdberoende typ*) bedöms enligt R7D. 8230 utan undertyp bedöms på **krontäckning och igenväxning** — under 30 % krontäckning och ingen tydlig igenväxning i orto ger fullgod — eftersom vägledningen beskriver typen som störningsberoende men naturligt gles på grund av tunt jordlager och torka, särskilt vid kusten. Ligger en 8230-yta i betesmark eller ett TUVA-objekt prövas den även enligt R7A. Arbetsplanens lista över hävdberoende typer (bilaga 3) påverkas inte — den styr prioriteringen, inte bedömningen.
 
+*Kontrollkod:* R7D sätter *Vad ska kontrolleras* 6 Annan negativ påverkan. På hällmark som inte är hävdberoende (8230 utan undertyp, 8232) räknas igenväxning dit, eftersom den inte beror på upphörd hävd. På 8231, 6110 och 8230-ytor i betesmark eller TUVA-objekt gäller i stället 3 Hävd (R7A).
+
 #### Bevarandeplanen som underlag
 
 *Utkast 2026-10-06, del av R7.*
@@ -639,6 +643,7 @@ FAQ fråga 9 vill ha svar på fem frågor, och förvaltardialogen bidrar direkt 
 
 ### Versionshistorik
 
+- **2.33** (2026-12-01) — avsnitt 4: avgränsning av kontrollkod 6 *Annan negativ påverkan*. Avsnitt 5, R7D: igenväxning på icke hävdberoende hällmark (8230, 8232) kodas som 6, på 8231/6110 och hällmark i betesmark som 3 Hävd.
 - **2.32** (2026-11-27) — avsnitt 6: inget nytt slutdatum när naturtypsstatusen inte omprövas (R7-omprövning punkt 4). Förtydligar att "slutdatum = datum för din bedömning" bara gäller när bedömningen faktiskt prövar typen och statusen.
 - **2.31** (2026-11-26) — avsnitt 5: *Typ ej styrkt* behåller typen (FAQ 22). Förslaget blir Ja, egen prövning, justering 1, klassning 1 och tillstånd okänt i stället för 4 Osäker och klassning 3 (4 675 ytor). *Nej, ej styrkt* bara när något talar emot typen.
 - **2.30** (2026-11-26) — avsnitt 5, R7A: nytt värde *Del av ytan* i hävd enligt skiften (bete varje år på 25–50 % av ytan, tidigare *Nej*). 67 ytor, 20 nya R7-utfall, främst *Icke fullgod* som blir *Typ ej styrkt* eller *Till fält*.
